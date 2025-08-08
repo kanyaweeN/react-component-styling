@@ -5,6 +5,41 @@
   text-align: center;
 }
 
+.button-components-section {
+  position: absolute;
+  top: 273px;
+  left: 119px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.button-components-section-primary {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  justify-content: space-between;
+}
+
+.button-components-section-secondary {
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  justify-content: space-between;
+}
+
+.alert-components-section {
+  position: absolute;
+  top: 251px;
+  left: 700px;
+}
+
+.alert-components-section-primary {
+  display: flex;
+  flex-direction: column;
+  gap: 31px;
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;
@@ -39,3 +74,5 @@
 .read-the-docs {
   color: #888;
 }
+
+
