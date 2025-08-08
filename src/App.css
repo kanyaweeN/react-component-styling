@@ -39,3 +39,104 @@
 .read-the-docs {
   color: #888;
 }
+
+/* Layout for demo */
+.App {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.button-components-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 120px 240px;
+  align-items: center;
+  gap: 24px;
+}
+
+.label {
+  text-align: right;
+}
+
+/* Button styles */
+.btn {
+  width: 190px;
+  height: 56px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.btn-primary {
+  background: #074EE8;
+}
+
+.btn-secondary {
+  background: #07A4E8;
+}
+
+.btn-danger {
+  background: #DE5753;
+}
+
+.btn-success {
+  background: #26B795;
+}
+
+/* Alerts section */
+.alert-components-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.alert {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.alert-icon {
+  font-size: 22px;
+}
+
+.alert-icon-img {
+  width: 24px;
+  height: 24px;
+}
+
+.alert-text {
+  color: #444444;
+  font-weight: 700;
+}
+
+.alert-error {
+  background: #F9C8C8;
+  color: #7b2f2f;
+}
+
+.alert-warning {
+  background: #F9D9C8;
+  color: #8a4b12;
+}
+
+.alert-info {
+  background: #F9EBC8;
+  color: #7a6113;
+}
+
+.alert-success {
+  background: #CEF;
+  color: #1b6b4f;
+}
