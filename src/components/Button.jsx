@@ -1,3 +1,12 @@
-// Start coding here
+export default function Button({ variant = "primary", size = "large", children }) {
+  const className = [
+    "btn",
+    `btn-${variant}`,
+    size ? `btn-${size}` : null,
+  ]
+    .filter(Boolean)
+    .join(" ");
 
-function Button() {}
+  return <button className={className}>{children}</button>;
+}
+
